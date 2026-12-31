@@ -186,7 +186,7 @@ msg('formMessage', '');
 
 async function upload(file) {
 const ext = (file.name.split('.').pop() || 'jpg').toLowerCase();
-const path = "${crypto.randomUUID()}.${ext}";
+const path = `${Date.now()}-${Math.random().toString(36).slice(2)}.${ext}`;
 
 const { error } = await db.storage
 .from('thumbnails')
