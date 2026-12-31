@@ -1,7 +1,14 @@
-// Public browser configuration only. Never place a Supabase service_role key here.
+
 window.APP_CONFIG = {
-  SUPABASE_URL: "https://YOUR-PROJECT-REF.supabase.co",
-  SUPABASE_ANON_KEY: "YOUR_SUPABASE_ANON_OR_PUBLISHABLE_KEY",
+  // Supabase Project Configuration
+  SUPABASE_URL: "https://zyvhshoevnbvsxyajqal.supabase.co",
+
+  // Supabase Publishable Key
+  SUPABASE_ANON_KEY: "sb_publishable_m4ARKOUooLjgnyj9KX8ufg_4l8gTApm",
+
+  // Authorized Website Admin
   ADMIN_EMAIL: "professionaleditor301@gmail.com",
-  WHATSAPP_CHANNEL_URL: "https://whatsapp.com/channel/YOUR_CHANNEL_ID"
+
+  // WhatsApp Channel
+  WHATSAPP_CHANNEL_URL: "https://whatsapp.com/channel/0029VbCNUegHAdNeeU5yZ330"
 };
