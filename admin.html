@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08080d"><title>Admin — Pro Editor</title><link rel="stylesheet" href="assets/style.css"></head>
+<body><main class="admin-shell">
+  <a class="brand admin-brand" href="./"><span class="brand-icon">▶</span><span><b>PRO <em>EDITOR</em></b><small>PRIVATE CONTROL ROOM</small></span></a>
+  <section id="loginPanel" class="panel login-panel"><span class="eyebrow">RESTRICTED ACCESS</span><h1>Admin sign in</h1><p>Only the authorized administrator can continue.</p>
+    <button id="googleLogin" class="btn btn-google">Continue with Google</button>
+    <div class="or">OR SIGN IN WITH EMAIL</div>
+    <label>Email address<input id="email" type="email" autocomplete="username" placeholder="admin email"></label>
+    <label>Password<input id="password" type="password" autocomplete="current-password" placeholder="Password"></label>
+    <button id="emailLogin" class="btn btn-primary full">Login Now</button><p id="loginMessage" class="message"></p>
+  </section>
+  <section id="dashboard" class="hidden">
+    <div class="dash-top"><div><span class="eyebrow">CONTROL ROOM</span><h1>Video dashboard</h1></div><button id="logout" class="btn btn-ghost">Sign out</button></div>
+    <section class="panel"><h2 id="formHeading">Publish a video</h2><form id="videoForm">
+      <input id="videoId" type="hidden">
+      <label>Thumbnail image<input id="thumbnail" type="file" accept="image/*"></label>
+      <div class="field-hint">Use a 16:9 or 9:16 image. JPG, PNG or WebP recommended.</div>
+      <label>Video title<input id="title" maxlength="140" required placeholder="Enter video title"></label>
+      <label>Thumbnail aspect ratio<select id="aspectRatio"><option value="16:9">16:9 Landscape</option><option value="9:16">9:16 Portrait</option></select></label>
+      <label>Download link<input id="downloadUrl" type="url" placeholder="https://..."></label>
+      <label>Watch / play link <span class="optional">OPTIONAL</span><input id="watchUrl" type="url" placeholder="https://..."></label>
+      <button class="btn btn-primary full" type="submit">Publish Now</button><button id="cancelEdit" class="btn btn-ghost full hidden" type="button">Cancel edit</button>
+      <p id="formMessage" class="message"></p>
+    </form></section>
+    <section class="panel"><h2>Published videos & analytics</h2><div id="adminVideos" class="admin-list">Loading…</div></section>
+  </section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="assets/config.js"></script><script src="assets/admin.js"></script>
+</body></html>
